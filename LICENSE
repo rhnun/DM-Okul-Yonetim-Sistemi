@@ -1,0 +1,47 @@
+DM Okul Yönetim Sistemi — Ticari Yazılım Kullanım Lisansı
+Telif Hakkı (c) 2026 Orhan Uzan. Tüm Hakları Saklıdır.
+
+1. KULLANIM HAKKI
+Bu yazılımın (DM Okul Yönetim Sistemi) geliştirici tarafından resmi kanallardan
+yayınlanan kurulum paketleri ve gelecekte yayınlanacak güncellemeleri, son
+kullanıcılar ve eğitim kurumları tarafından mevcut kullanım ve lisans koşulları
+kapsamında serbestçe kurulabilir ve kullanılabilir.
+
+2. FİKRİ MÜLKİYET VE KAYNAK KODLAR
+Yazılımın tüm kaynak kodları, algoritmaları, derlenmiş ikili modülleri, arayüz
+tasarımları, veri yapıları ve dokümantasyonunun tüm telif ve fikri mülkiyet
+hakları münhasıran geliştiriciye (Orhan Uzan) aittir. Yazılımın kullanıma
+sunulması kaynak kodlar üzerinde herhangi bir mülkiyet veya erişim hakkı
+doğurmaz.
+
+3. KISITLAMALAR
+Geliştiricinin önceden yazılı izni olmaksızın aşağıdaki işlemler yasaktır:
+- Yazılımın kaynak kodlarını elde etmeye yönelik tersine mühendislik
+  (reverse engineering), çözümleme (decompilation) veya sökme (disassembly)
+  işlemleri yapmak,
+- Yazılımı değiştirmek, uyarlamak, türev eser oluşturmak veya başka bir ad/marka
+  altında yeniden paketlemek,
+- Yazılımı üçüncü kişilere satmak, kiralamak, alt lisanslamak veya resmi yayın
+  kanalları dışında ticari amaçla dağıtmak,
+- Yazılımdaki lisans, sürüm kontrolü veya güvenlik mekanizmalarını devre dışı
+  bırakmak.
+
+4. GÜNCELLEMELER VE DESTEK
+Geliştirici tarafından yapılan iyileştirmeler ve yeni sürümler resmi yayın
+sayfası üzerinden paylaşıldığında kullanıcılar güncel sürümleri indirip
+kullanmaya devam edebilir. Yazılım "olduğu gibi" (AS-IS) sunulur.
+
+İletişim: Orhan Uzan • orhanuzan@gmail.com • +90 544 828 7064
+
+---
+
+DM Okul Yönetim Sistemi — Commercial Software End-User License Agreement (EULA)
+Copyright (c) 2026 Orhan Uzan. All Rights Reserved.
+
+End users and educational institutions may install and use official releases
+and published updates of DM Okul Yönetim Sistemi under the applicable license
+terms. All source code, compiled binaries, algorithms, designs, and intellectual
+property remain the exclusive property of Orhan Uzan. Reverse engineering,
+decompilation, modification, rebranding, unauthorized redistribution, resale, or
+circumvention of licensing/update mechanisms is strictly prohibited without
+prior written permission from the copyright holder.
